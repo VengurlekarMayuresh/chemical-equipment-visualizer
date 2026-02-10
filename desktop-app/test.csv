@@ -1,0 +1,6 @@
+Equipment Name, Type, Flowrate, Pressure, Temperature
+Reactor A, Reactor, 100, 50, 200
+Reactor B, Reactor, 110, 55, 210
+Pump X, Pump, 500, 10, 40
+Pump Y, Pump, 520, 12, 42
+Heat Exchanger 1, Heat Exchanger, 200, 20, 150

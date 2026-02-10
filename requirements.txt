@@ -1,0 +1,90 @@
+# ============================================================================
+# Chemical Equipment Visualizer - Consolidated Requirements
+# ============================================================================
+# This file combines dependencies from all three components:
+# - Backend (Django API)
+# - Desktop App (PyQt5)
+# - Web Frontend (React - listed for reference)
+# ============================================================================
+
+# ============================================================================
+# BACKEND DEPENDENCIES (Django API)
+# ============================================================================
+asgiref==3.11.1
+certifi==2026.1.4
+charset-normalizer==3.4
+Django==5.1.6
+django-cors-headers==4.7.0
+djangorestframework==3.15.2
+djangorestframework-simplejwt==5.5.0
+idna==3.10
+numpy==2.2.2
+pandas==2.2.3
+pdfkit==1.0.0
+Pillow==11.1.0
+PyJWT==2.10.1
+python-dateutil==2.9.0.post0
+python-dotenv
+pytz==2025.1
+reportlab==4.3.0
+requests==2.32.3
+six==1.17.0
+sqlparse==0.5.3
+supabase
+tzdata==2025.1
+urllib3==2.3.0
+
+# ============================================================================
+# DESKTOP APP DEPENDENCIES (PyQt5)
+# ============================================================================
+PyQt5==5.15.11
+PyQt5-Qt5==5.15.16
+PyQt5_sip==12.16.1
+matplotlib==3.10.0
+# Note: supabase, requests, numpy, reportlab already listed above
+
+# ============================================================================
+# WEB FRONTEND DEPENDENCIES (React/Node.js)
+# ============================================================================
+# The web frontend uses npm/yarn and package.json for dependency management.
+# For reference, key dependencies include:
+#
+# Production Dependencies:
+#   - react: ^19.2.4
+#   - react-dom: ^19.2.4
+#   - react-router-dom: ^7.13.0
+#   - @supabase/supabase-js: ^2.95.3
+#   - axios: ^1.13.4
+#   - chart.js: ^4.5.1
+#   - react-chartjs-2: ^5.3.1
+#   - plotly.js: ^3.3.1
+#   - react-plotly.js: ^2.6.0
+#   - html2pdf.js: ^0.14.0
+#   - lucide-react: ^0.563.0
+#   - tailwindcss: ^3.4.19
+#
+# Dev Dependencies:
+#   - react-scripts: 5.0.1
+#   - autoprefixer: ^10.4.24
+#   - postcss: ^8.5.6
+#
+# To install web frontend dependencies:
+#   cd web-frontend
+#   npm install
+
+# ============================================================================
+# INSTALLATION INSTRUCTIONS
+# ============================================================================
+# 
+# For Backend:
+#   cd backend
+#   pip install -r ../requirements.txt
+#
+# For Desktop App:
+#   cd desktop-app
+#   pip install -r ../requirements.txt
+#
+# For Web Frontend:
+#   cd web-frontend
+#   npm install
+# ============================================================================
